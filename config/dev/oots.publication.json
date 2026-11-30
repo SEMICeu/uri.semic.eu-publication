@@ -12,8 +12,8 @@
     "disabled": false
   },
   {
-    "dummy": "22",
-    "urlref": "/OOTS/EvidenceOfBirth/releases/0.0.2/",
+    "dummy": "23",
+    "urlref": "/OOTS/EvidenceOfBirth/releases/0.0.3/",
     "repository": "git@uri.semic.eu-thema:SEMICeu/uri.semic.eu-thema.git",
     "branchtag": "oots",
     "name": "evidenceofbirth",
@@ -25,8 +25,8 @@
     "disabled": false
   },
   {
-    "dummy": "2",
-    "urlref": "/OOTS/EvidenceOfCertificateAdmissionSecondaryEducation/releases/0.0.1/",
+    "dummy": "3",
+    "urlref": "/OOTS/EvidenceOfCertificateAdmissionSecondaryEducation/releases/0.0.2/",
     "repository": "git@uri.semic.eu-thema:SEMICeu/uri.semic.eu-thema.git",
     "branchtag": "oots",
     "name": "evidenceofcertificateadmissionsecondaryeducation",
@@ -38,8 +38,8 @@
     "disabled": false
   },
   {
-    "dummy": "22",
-    "urlref": "/OOTS/EvidenceOfRoadworthiness/releases/0.0.3/",
+    "dummy": "23",
+    "urlref": "/OOTS/EvidenceOfRoadworthiness/releases/0.0.4/",
     "repository": "git@uri.semic.eu-thema:SEMICeu/uri.semic.eu-thema.git",
     "branchtag": "oots",
     "name": "evidenceofroadworthiness",
@@ -51,8 +51,8 @@
     "disabled": false
   },
   {
-    "dummy": "17",
-    "urlref": "/OOTS/EvidenceOfCitizenship/releases/0.0.2/",
+    "dummy": "18",
+    "urlref": "/OOTS/EvidenceOfCitizenship/releases/0.0.3/",
     "repository": "git@uri.semic.eu-thema:SEMICeu/uri.semic.eu-thema.git",
     "branchtag": "oots",
     "name": "evidenceofcitizenship",
@@ -64,8 +64,8 @@
     "disabled": false
   },
   {
-    "dummy": "10",
-    "urlref": "/OOTS/EvidenceOfDeathOfChild/releases/0.0.1/",
+    "dummy": "11",
+    "urlref": "/OOTS/EvidenceOfDeathOfChild/releases/0.0.2/",
     "repository": "git@uri.semic.eu-thema:SEMICeu/uri.semic.eu-thema.git",
     "branchtag": "oots",
     "name": "evidenceofdeathofchild",
@@ -77,8 +77,8 @@
     "disabled": false
   },
   {
-    "dummy": "7",
-    "urlref": "/OOTS/EvidenceOfDeathOfParent/releases/0.0.1/",
+    "dummy": "8",
+    "urlref": "/OOTS/EvidenceOfDeathOfParent/releases/0.0.2/",
     "repository": "git@uri.semic.eu-thema:SEMICeu/uri.semic.eu-thema.git",
     "branchtag": "oots",
     "name": "evidenceofdeathofparent",
@@ -90,8 +90,8 @@
     "disabled": false
   },
   {
-    "dummy": "6",
-    "urlref": "/OOTS/EvidenceOfDeathOfSibling/releases/0.0.1/",
+    "dummy": "7",
+    "urlref": "/OOTS/EvidenceOfDeathOfSibling/releases/0.0.2/",
     "repository": "git@uri.semic.eu-thema:SEMICeu/uri.semic.eu-thema.git",
     "branchtag": "oots",
     "name": "evidenceofdeathofsibling",
@@ -103,8 +103,8 @@
     "disabled": false
   },
   {
-    "dummy": "1",
-    "urlref": "/OOTS/EvidenceOfDisability/releases/0.0.1/",
+    "dummy": "2",
+    "urlref": "/OOTS/EvidenceOfDisability/releases/0.0.2/",
     "repository": "git@uri.semic.eu-thema:SEMICeu/uri.semic.eu-thema.git",
     "branchtag": "oots",
     "name": "evidenceofdisability",
@@ -116,8 +116,8 @@
     "disabled": false
   },
   {
-    "dummy": "18",
-    "urlref": "/OOTS/EvidenceOfNationality/releases/0.0.2/",
+    "dummy": "19",
+    "urlref": "/OOTS/EvidenceOfNationality/releases/0.0.3/",
     "repository": "git@uri.semic.eu-thema:SEMICeu/uri.semic.eu-thema.git",
     "branchtag": "oots",
     "name": "evidenceofnationality",
@@ -129,8 +129,8 @@
     "disabled": false
   },
     {
-    "dummy": "12",
-    "urlref": "/OOTS/EvidenceOfBirthOfChild/releases/0.0.1/",
+    "dummy": "13",
+    "urlref": "/OOTS/EvidenceOfBirthOfChild/releases/0.0.2/",
     "repository": "git@uri.semic.eu-thema:SEMICeu/uri.semic.eu-thema.git",
     "branchtag": "oots",
     "name": "evidenceofbirthofchild",  
@@ -142,8 +142,8 @@
     "disabled": false
   },
     {
-    "dummy": "13",
-    "urlref": "/OOTS/EvidenceOfBirthOfSibling/releases/0.0.1/",
+    "dummy": "14",
+    "urlref": "/OOTS/EvidenceOfBirthOfSibling/releases/0.0.2/",
     "repository": "git@uri.semic.eu-thema:SEMICeu/uri.semic.eu-thema.git",
     "branchtag": "oots",
     "name": "evidenceofbirthofsibling",   
