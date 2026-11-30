@@ -25,7 +25,7 @@
     "disabled": false
   },
   {
-    "dummy": "3",
+    "dummy": "4",
     "urlref": "/OOTS/EvidenceOfCertificateAdmissionSecondaryEducation/releases/0.0.2/",
     "repository": "git@uri.semic.eu-thema:SEMICeu/uri.semic.eu-thema.git",
     "branchtag": "oots",
@@ -77,7 +77,7 @@
     "disabled": false
   },
   {
-    "dummy": "9",
+    "dummy": "10",
     "urlref": "/OOTS/EvidenceOfDeathOfParent/releases/0.0.2/",
     "repository": "git@uri.semic.eu-thema:SEMICeu/uri.semic.eu-thema.git",
     "branchtag": "oots",
@@ -90,7 +90,7 @@
     "disabled": false
   },
   {
-    "dummy": "8",
+    "dummy": "9",
     "urlref": "/OOTS/EvidenceOfDeathOfSibling/releases/0.0.2/",
     "repository": "git@uri.semic.eu-thema:SEMICeu/uri.semic.eu-thema.git",
     "branchtag": "oots",
@@ -103,7 +103,7 @@
     "disabled": false
   },
   {
-    "dummy": "2",
+    "dummy": "3",
     "urlref": "/OOTS/EvidenceOfDisability/releases/0.0.2/",
     "repository": "git@uri.semic.eu-thema:SEMICeu/uri.semic.eu-thema.git",
     "branchtag": "oots",
