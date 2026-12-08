@@ -206,7 +206,7 @@
     "urlref": "/DCAT-AP/releases/3.0.1",
     "repositorypublic": "git@github.com:SEMICeu/Semicthema-DCAT-AP.git",
     "repository": "git@semicthema-DCAT-AP:SEMICeu/Semicthema-DCAT-AP.git",
-    "branchtag": "3.0",
+    "branchtag": "fd808dad9aedd1b079c2a5d9f889c3b75db4e7dc",
     "name": "dcat-ap",
     "filename": "config/dcat-ap.json",
     "navigation": {
@@ -223,7 +223,7 @@
     "urlref": "/DCAT-AP/drafts/3.0.2",
     "repositorypublic": "git@github.com:SEMICeu/Semicthema-DCAT-AP.git",
     "repository": "git@semicthema-DCAT-AP:SEMICeu/Semicthema-DCAT-AP.git",
-    "branchtag": "3.0",
+    "branchtag": "3.0.2",
     "name": "dcat-ap",
     "filename": "config/dcat-ap.json",
     "navigation": {
@@ -241,7 +241,7 @@
     "urlref": "/DCAT-AP/drafts/latest",
     "repositorypublic": "git@github.com:SEMICeu/Semicthema-DCAT-AP.git",
     "repository": "git@semicthema-DCAT-AP:SEMICeu/Semicthema-DCAT-AP.git",
-    "branchtag": "3.0",
+    "branchtag": "3.X-latest",
     "name": "dcat-ap",
     "filename": "config/dcat-ap.json",
     "navigation": {
@@ -344,7 +344,7 @@
     "dummy": 80
   },
   {
-    "urlref": "/DCAT-AP/drafts/3.0.1-hvd",
+    "urlref": "/DCAT-AP/releases/3.0.1-hvd",
     "repositorypublic": "git@github.com:SEMICeu/Semicthema-DCAT-AP.git",
     "repository": "git@semicthema-DCAT-AP:SEMICeu/Semicthema-DCAT-AP.git",
     "branchtag": "HVD",
@@ -354,7 +354,10 @@
       "prev": "https://semiceu.github.io/DCAT-AP/releases/3.0.0-hvd"
     },
     "private": true,
-    "dummy": 25
+    "contextgenerator": {
+      "parameters": "-c -l label"
+    },
+    "dummy": 51
   },
   {
     "urlref": "/MLDCAT-AP/releases/3.1.0",
@@ -392,5 +395,19 @@
     "private": true,
     "note": "Because the toolchain currently looks for paths starting with /doc/vocabularium to render to RDF, also this publication point is added",
     "dummy": 44
+  },
+  {
+    "urlref": "/AIDCAT-AP/releases/3.0.0",
+    "repository": "git@uri.semic.eu-thema:SEMICeu/uri.semic.eu-thema.git",
+    "branchtag": "ReSpecCV",
+    "name": "aidcat-ap",
+    "filename": "config/aidcat-ap.json",
+    "navigation": {
+      "prev": "https://semiceu.github.io/AIDCAT-AP/releases/3.0.0/"
+    },
+    "contextgenerator": {
+      "parameters": "-d -l label"
+    },
+    "dummy": 30
   }
 ]

@@ -45,7 +45,7 @@
 	}
 	},
 	{
-	"dummy": "67",
+	"dummy": "68",
 	"urlref": "/EGDC_CaseStudy/releases/1.0.2",
 	"repository": "git@uri.semic.eu-thema:SEMICeu/uri.semic.eu-thema.git",
 	"branchtag": "ReSpecCV",
@@ -60,7 +60,7 @@
 	}
 	},
 	{
-	"dummy": "7",
+	"dummy": "22",
 	"urlref": "/EGDC_Rule/releases/1.0.0",
 	"repository": "git@uri.semic.eu-thema:SEMICeu/uri.semic.eu-thema.git",
 	"branchtag": "ReSpecCV",
@@ -116,7 +116,7 @@
 	  }
 	},
 		{
-	  "dummy": "73",
+	  "dummy": "74",
 	  "urlref": "/TTPA/releases/0.0.3",
 	  "repository": "git@uri.semic.eu-thema:SEMICeu/uri.semic.eu-thema.git",
 	  "branchtag": "ReSpecCV",
@@ -236,6 +236,21 @@
      "name": "rrmv",
      "filename": "config/rrmv-voc.json",
      "navigation": {}
-   }
+   },
+	{
+	"dummy": "11",
+	"urlref": "/Thesaurus/releases/1.0.0",
+	"repository": "git@uri.semic.eu-thema:SEMICeu/uri.semic.eu-thema.git",
+	"branchtag": "ReSpecCV",
+	"name": "thesaurus",
+	"filename": "config/thesaurus.json",
+	"navigation": {
+	  "prev":"https://semiceu.github.io/Thesaurus/releases/1.0.0/"
+
+	},
+	"shaclgenerator" : {
+	   "parameters": "-m individual -c nodekind"
+	}
+	}
 ]
   
