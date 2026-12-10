@@ -12,7 +12,7 @@
     "disabled": false
   },
   {
-    "dummy": "28",
+    "dummy": "29",
     "urlref": "/OOTS/EvidenceOfBirth/releases/0.0.3/",
     "repository": "git@uri.semic.eu-thema:SEMICeu/uri.semic.eu-thema.git",
     "branchtag": "oots",
@@ -129,7 +129,7 @@
     "disabled": false
   },
     {
-    "dummy": "19",
+    "dummy": "20",
     "urlref": "/OOTS/EvidenceOfBirthOfChild/releases/0.0.2/",
     "repository": "git@uri.semic.eu-thema:SEMICeu/uri.semic.eu-thema.git",
     "branchtag": "oots",
@@ -142,7 +142,7 @@
     "disabled": false
   },
     {
-    "dummy": "20",
+    "dummy": "21",
     "urlref": "/OOTS/EvidenceOfBirthOfSibling/releases/0.0.2/",
     "repository": "git@uri.semic.eu-thema:SEMICeu/uri.semic.eu-thema.git",
     "branchtag": "oots",
