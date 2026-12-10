@@ -129,7 +129,7 @@
     "disabled": false
   },
     {
-    "dummy": "22",
+    "dummy": "23",
     "urlref": "/OOTS/EvidenceOfBirthOfChild/releases/0.0.2/",
     "repository": "git@uri.semic.eu-thema:SEMICeu/uri.semic.eu-thema.git",
     "branchtag": "oots",
@@ -142,7 +142,7 @@
     "disabled": false
   },
     {
-    "dummy": "23",
+    "dummy": "24",
     "urlref": "/OOTS/EvidenceOfBirthOfSibling/releases/0.0.2/",
     "repository": "git@uri.semic.eu-thema:SEMICeu/uri.semic.eu-thema.git",
     "branchtag": "oots",
