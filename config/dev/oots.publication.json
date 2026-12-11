@@ -64,7 +64,7 @@
     "disabled": false
   },
   {
-    "dummy": "18",
+    "dummy": "19",
     "urlref": "/OOTS/EvidenceOfDeathOfChild/releases/0.0.2/",
     "repository": "git@uri.semic.eu-thema:SEMICeu/uri.semic.eu-thema.git",
     "branchtag": "oots",
@@ -90,7 +90,7 @@
     "disabled": false
   },
   {
-    "dummy": "16",
+    "dummy": "17",
     "urlref": "/OOTS/EvidenceOfDeathOfSibling/releases/0.0.2/",
     "repository": "git@uri.semic.eu-thema:SEMICeu/uri.semic.eu-thema.git",
     "branchtag": "oots",
