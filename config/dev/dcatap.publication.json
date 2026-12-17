@@ -124,7 +124,7 @@
       "next": "https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0/"
     },
     "private": true,
-    "dummy": 92
+    "dummy": 93
   },
   {
     "urlref": "/StatDCAT-AP/s1n/drafts/3.0.0",
@@ -135,7 +135,7 @@
     "filename": "config/s1n.json",
     "navigation": {},
     "private": true,
-    "dummy": 59
+    "dummy": 60
   },
   {
     "urlref": "/doc/vocabularium/s1n/drafts/3.0.0",
