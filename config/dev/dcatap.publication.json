@@ -124,6 +124,9 @@
       "next": "https://semiceu.github.io/StatDCAT-AP/drafts/3.0.0/"
     },
     "private": true,
+    "contextgenerator": {
+      "parameters": "-c -l label"
+    },
     "dummy": 94
   },
   {
